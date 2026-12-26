@@ -14,6 +14,6 @@ window.JS_CONFIG = {
    * O README explica onde pegar esses dois dados no Supabase.
    * Use só a chave pública (sb_publishable_...). A chave secreta nunca pode vir para este arquivo.
    */
-  supabaseUrl: '',
-  supabaseChave: '',
+  supabaseUrl: 'https://tflfccajjkhubwprqqct.supabase.co',
+  supabaseChave: 'sb_publishable_MxcT5peKBgqbme8BMgnEFA_7H33uDKi',
 };
