@@ -19,7 +19,12 @@ window.JS_CONCORRENTES = {
       "planos": "Serviço R$ 225, comércio R$ 245 e, com assessor dedicado, R$ 395.",
       "ponto": "Abre o CNPJ de graça, mas pede 12 meses de fidelidade.",
       "pergunta": "Se você quiser sair no terceiro mês, quanto custa?",
-      "url": "https://www.contabilizei.com.br/"
+      "url": "https://www.contabilizei.com.br/",
+      "vistos": [
+        225,
+        255,
+        395
+      ]
     },
     {
       "id": "agilize",
@@ -34,7 +39,12 @@ window.JS_CONCORRENTES = {
       "planos": "Starter R$ 159, Basic R$ 259 e, com gerente dedicado, R$ 450.",
       "ponto": "O preço é para o Simples. Lucro Presumido, só com orçamento.",
       "pergunta": "Quem confere a sua nota antes de ela sair?",
-      "url": "https://agilize.com.br/planos/"
+      "url": "https://agilize.com.br/planos/",
+      "vistos": [
+        159,
+        259,
+        450
+      ]
     },
     {
       "id": "contaja",
@@ -48,7 +58,11 @@ window.JS_CONCORRENTES = {
       "planos": "Simples a partir de R$ 157 e Lucro Presumido a partir de R$ 237.",
       "ponto": "Não atende MEI.",
       "pergunta": "Funcionário e folha já entram nesse preço?",
-      "url": "https://contaja.com.br/quanto-custa/"
+      "url": "https://contaja.com.br/quanto-custa/",
+      "vistos": [
+        157,
+        237
+      ]
     },
     {
       "id": "razonet",
@@ -63,7 +77,12 @@ window.JS_CONCORRENTES = {
       "planos": "Serviço a partir de R$ 199, comércio e indústria a partir de R$ 249 e MEI a partir de R$ 49.",
       "ponto": "Atende MEI por um preço baixo, porta de entrada para quem está começando.",
       "pergunta": "Quem te liga quando a Receita manda um aviso?",
-      "url": "https://razonet.com.br/"
+      "url": "https://razonet.com.br/",
+      "vistos": [
+        49,
+        199,
+        249
+      ]
     }
   ]
 };

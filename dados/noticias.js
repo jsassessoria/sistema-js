@@ -5,8 +5,117 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-26T10:20:00-03:00",
+  "atualizado": "2026-12-26",
   "itens": [
+    {
+      "id": "nb8d822fd75",
+      "dt": "2026-12-25",
+      "cat": "mei",
+      "quem": [
+        "mei"
+      ],
+      "t": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    },
+    {
+      "id": "n694dbc9e04",
+      "dt": "2026-12-24",
+      "cat": "folha",
+      "quem": [
+        "func"
+      ],
+      "t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+    },
+    {
+      "id": "n983e7bd91f",
+      "dt": "2026-12-23",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/"
+    },
+    {
+      "id": "n535f6a4adb",
+      "dt": "2026-12-23",
+      "cat": "mei",
+      "quem": [
+        "mei"
+      ],
+      "t": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/perdao-de-dividas-do-mei-sera-automatico-a-partir-de-1o-de-janeiro/"
+    },
+    {
+      "id": "n877a493b6e",
+      "dt": "2026-12-23",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/"
+    },
+    {
+      "id": "n8afbddaa42",
+      "dt": "2026-12-23",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros-e-servidores/"
+    },
+    {
+      "id": "n360c3c45a4",
+      "dt": "2026-12-23",
+      "cat": "impostos",
+      "quem": [
+        "sim"
+      ],
+      "t": "Arrecadação das receitas federais em novembro soma R$ 253,9 bilhões, mostra levantamento da RFB",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/arrecadacao-das-receitas-federais-em-novembro-soma-r-2539-bilhoes-mostra-levantamento-da-rfb/"
+    },
+    {
+      "id": "n5a64a5b64a",
+      "dt": "2026-12-23",
+      "cat": "mei",
+      "quem": [
+        "mei"
+      ],
+      "t": "Teto do MEI sobe para R$ 110 mil em 2027, mas regras de 2026 exigem atenção",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "n78eea001a9",
+      "dt": "2026-12-22",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
+      "fonte": "Conselho Federal de Contabilidade",
+      "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/"
+    },
+    {
+      "id": "n90ff941f05",
+      "dt": "2026-12-19",
+      "cat": "impostos",
+      "quem": [],
+      "t": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
+      "fonte": "Conselho Federal de Contabilidade",
+      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/"
+    },
+    {
+      "id": "nf6eb2d5a0e",
+      "dt": "2026-12-19",
+      "cat": "impostos",
+      "quem": [],
+      "t": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+      "fonte": "Conselho Federal de Contabilidade",
+      "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/"
+    },
     {
       "id": "caixa",
       "fixo": true,
