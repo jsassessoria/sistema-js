@@ -5,8 +5,19 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-26",
+  "atualizado": "2026-12-27",
   "itens": [
+    {
+      "id": "n4ebffc764c",
+      "dt": "2026-12-27",
+      "cat": "impostos",
+      "quem": [
+        "sim"
+      ],
+      "t": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+    },
     {
       "id": "nb8d822fd75",
       "dt": "2026-12-25",
@@ -97,6 +108,26 @@ window.JS_NOTICIAS = {
       "t": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
       "fonte": "Conselho Federal de Contabilidade",
       "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/"
+    },
+    {
+      "id": "n17dfd649e9",
+      "dt": "2026-12-22",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Reforma Tributária: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/"
+    },
+    {
+      "id": "n54b94d0d92",
+      "dt": "2026-12-22",
+      "cat": "impostos",
+      "quem": [
+        "sim"
+      ],
+      "t": "Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/"
     },
     {
       "id": "n90ff941f05",
