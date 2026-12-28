@@ -5,8 +5,17 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-27",
+  "atualizado": "2026-12-28",
   "itens": [
+    {
+      "id": "n4964fba12d",
+      "dt": "2026-12-28",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+    },
     {
       "id": "n4ebffc764c",
       "dt": "2026-12-27",
@@ -17,6 +26,15 @@ window.JS_NOTICIAS = {
       "t": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+    },
+    {
+      "id": "n1a2457cbeb",
+      "dt": "2026-12-27",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
     },
     {
       "id": "nb8d822fd75",
