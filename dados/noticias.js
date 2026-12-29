@@ -5,7 +5,7 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "itens": [
     {
       "id": "n4964fba12d",
@@ -35,6 +35,15 @@ window.JS_NOTICIAS = {
       "t": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
+    },
+    {
+      "id": "nbadd9c6c40",
+      "dt": "2026-12-27",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2"
     },
     {
       "id": "nb8d822fd75",
