@@ -5,8 +5,26 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "itens": [
+    {
+      "id": "n5c273b9c12",
+      "dt": "2026-12-30",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
+    },
+    {
+      "id": "n87f72be493",
+      "dt": "2026-12-29",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Fenacon e CFC solicitam ajustes em normas após adiamento da Reforma Tributária",
+      "fonte": "Fenacon",
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/"
+    },
     {
       "id": "n4964fba12d",
       "dt": "2026-12-28",
