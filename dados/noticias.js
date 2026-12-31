@@ -5,8 +5,26 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "itens": [
+    {
+      "id": "ne3ba4e104b",
+      "dt": "2026-12-31",
+      "cat": "folha",
+      "quem": [],
+      "t": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+    },
+    {
+      "id": "nef5c702939",
+      "dt": "2026-12-31",
+      "cat": "impostos",
+      "quem": [],
+      "t": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+      "fonte": "Conselho Federal de Contabilidade",
+      "url": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/"
+    },
     {
       "id": "n5c273b9c12",
       "dt": "2026-12-30",
