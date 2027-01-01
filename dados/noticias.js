@@ -5,8 +5,19 @@
  * "quem": sim (Simples), mei, pre (Presumido), func (tem funcionário), servsim (serviço no Simples), entrou (cliente novo de janeiro).
  */
 window.JS_NOTICIAS = {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "itens": [
+    {
+      "id": "n78ef2ba760",
+      "dt": "2027-01-01",
+      "cat": "folha",
+      "quem": [
+        "func"
+      ],
+      "t": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+    },
     {
       "id": "ne3ba4e104b",
       "dt": "2026-12-31",
@@ -24,6 +35,17 @@ window.JS_NOTICIAS = {
       "t": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
       "fonte": "Conselho Federal de Contabilidade",
       "url": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/"
+    },
+    {
+      "id": "n7d27dacb03",
+      "dt": "2026-12-31",
+      "cat": "mei",
+      "quem": [
+        "mei"
+      ],
+      "t": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
     },
     {
       "id": "n5c273b9c12",
